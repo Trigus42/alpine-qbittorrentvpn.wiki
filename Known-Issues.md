@@ -1,3 +1,5 @@
+# Build
+
 ## Wrong date due to outdated seccomp
 ```sh
 / # date
@@ -29,3 +31,8 @@ Example commands for the RPi:
 $ wget http://ftp.debian.org/debian/pool/main/libs/libseccomp/libseccomp2_2.5.1-1_armhf.deb
 $ dpkg -i libseccomp2_2.5.1-1_armhf.deb
 ```
+
+# Usage
+
+## Not connectable when using Wireguard
+I experienced the issue that qBT is not connectable, which for example is often needed for private trackers, when using Wireguard. This could very well be a bug on the side of my VPN provider, however if you experience the same issue you should try using OpenVPN instead, which worked for me.
