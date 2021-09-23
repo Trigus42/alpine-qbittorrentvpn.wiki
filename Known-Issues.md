@@ -24,7 +24,7 @@ WARNING: Ignoring https://dl-cdn.alpinelinux.org/alpine/v3.14/community: No such
 ```
 
 ### Solution:  
-Update the libseccomp2 package on your host machine to version 2.4 or newer. If no never version is available from your sources, try to manually download and install a newer version from [here](http://ftp.debian.org/debian/pool/main/libs/libseccomp/).
+Update the libseccomp2 package on your host machine to version 2.4 or newer. If no never version is available from your sources, try to manually download and install a newer version. If you are using a Debian based distro you can find packages [here](http://ftp.debian.org/debian/pool/main/libs/libseccomp/).
 
 Example commands for the RPi:
 ```
